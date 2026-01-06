@@ -1,0 +1,3 @@
+const { WholeWord } = require("lucide-react")
+
+Hello WholeWord
